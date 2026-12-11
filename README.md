@@ -1,5 +1,7 @@
 # VLCTechHub Open Space slides
 
+**[View the slides](https://llyorshch.github.io/vlctechfest-OST-4-communities/)**
+
 Opening slides for the [Open Space for tech communities](https://www.meetup.com/es-es/vlctechhub/events/317495224), built with [Slidev](https://sli.dev).
 
 ```sh
