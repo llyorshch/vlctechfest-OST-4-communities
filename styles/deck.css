@@ -1,0 +1,86 @@
+:root {
+  --yellow: #ffd500;
+  --ink: #1d1d1b;
+  --grey: #646464;
+  --line: #c9c9c4;
+}
+
+.slidev-layout {
+  font-family: 'Open Sans Variable', 'Open Sans', sans-serif;
+  color: var(--ink);
+  background: #fff;
+  padding: 40px 52px;
+  font-size: 20px;
+  line-height: 1.45;
+}
+
+.slidev-layout h1 {
+  font-size: 34px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0 0 24px;
+  color: var(--ink);
+}
+
+.slidev-layout p,
+.slidev-layout h1 + p { margin: 0 0 16px; line-height: 1.45; opacity: 1; }
+
+.slidev-layout svg text {
+  font-family: 'Open Sans Variable', 'Open Sans', sans-serif;
+  fill: var(--ink);
+}
+
+/* Cover */
+.slidev-layout.cover {
+  background: var(--yellow);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+}
+.slidev-layout.cover .logo { width: 250px; margin-bottom: auto; }
+.slidev-layout.cover h1 { font-size: 60px; line-height: 1.08; max-width: 800px; margin-bottom: 20px; }
+.slidev-layout.cover p,
+.slidev-layout.cover h1 + p { font-size: 24px; margin: 0; }
+.slidev-layout.cover .when { font-weight: 700; margin-top: 6px; }
+
+/* VLCTechHub */
+.slidev-layout.hub { display: grid; grid-template-columns: 430px 1fr; gap: 36px; align-items: center; }
+
+/* Principles */
+.rules { display: grid; grid-template-columns: 1fr 400px; gap: 44px; }
+.slidev-layout .rules ol { list-style: none; margin: 0; padding: 0; counter-reset: p; }
+.slidev-layout .rules li {
+  counter-increment: p;
+  position: relative;
+  margin: 0;
+  padding: 0 0 22px 56px;
+  font-size: 22px;
+  line-height: 1.35;
+}
+.slidev-layout .rules li strong { display: block; font-size: 25px; font-weight: 800; }
+.rules li::before {
+  content: counter(p);
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 36px;
+  text-align: center;
+}
+
+/* Marketplace */
+.slidev-layout.market { padding: 28px 36px; }
+.slidev-layout.market h1 { margin-bottom: 14px; }
+
+/* Q&A */
+.slidev-layout.questions { display: grid; grid-template-columns: 1fr 400px; gap: 40px; align-items: center; }
+.slidev-layout.questions h1 { font-size: 56px; line-height: 1.1; margin: 0; }
