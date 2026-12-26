@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "slidev slides.md --open",
     "build": "slidev build slides.md",
-    "export": "slidev export slides.md"
+    "export": "slidev export slides.md",
+    "build:pages": "slidev build slides.md --out dist/slides --base ${BASE:-/}slides/ && cp -r site/. dist/ && cp public/vlctechhub.png dist/ && cp node_modules/@fontsource-variable/open-sans/files/open-sans-latin-wght-normal.woff2 dist/open-sans.woff2"
   },
   "dependencies": {
     "@fontsource-variable/open-sans": "^5.3.1",

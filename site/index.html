@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Space for Valencian tech communities · VLCTechHub</title>
+  <meta name="description" content="VLCTechHub Open Space for Valencian tech communities, Saturday 12 December 2026: the event, the slides and the summary.">
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="alternate" hreflang="es" href="es/">
+  <link rel="alternate" hreflang="ca-ES-valencia" href="va/">
+  <script>
+    (function () {
+      // Old slide links (#/3) pointed at the site root; send them to the slides.
+      if (location.hash.indexOf('#/') === 0) { location.replace('slides/' + location.hash); return; }
+      // Show the browser's language, unless the visitor picked one; English is the fallback.
+      var lang = null;
+      try { lang = localStorage.getItem('lang'); } catch (e) {}
+      if (!lang) {
+        var langs = navigator.languages || [navigator.language || 'en'];
+        for (var i = 0; i < langs.length && !lang; i++) {
+          var l = String(langs[i]).toLowerCase();
+          if (l.indexOf('es') === 0) lang = 'es';
+          else if (l.indexOf('ca') === 0 || l.indexOf('va') === 0) lang = 'va';
+          else if (l.indexOf('en') === 0) lang = 'en';
+        }
+      }
+      if (lang === 'es' || lang === 'va') location.replace(lang + '/');
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav class="lang" aria-label="Language">
+        <a href="./" data-lang="en" hreflang="en" lang="en" aria-current="true">English</a>
+        <a href="es/" data-lang="es" hreflang="es" lang="es">Español</a>
+        <a href="va/" data-lang="va" hreflang="ca-ES-valencia" lang="ca-ES-valencia">Valencià</a>
+      </nav>
+      <img src="vlctechhub.png" alt="VLCTechHub" class="logo" width="200" height="92">
+      <h1>Open Space for Valencian tech communities</h1>
+      <p class="when">Saturday 12 December 2026 · 9:30–14:00 · Flywire offices, Valencia</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p class="lead">
+      Representatives of Valencia's tech communities met for a morning with no speakers and no fixed agenda.
+      They proposed the topics, built the timetable together and discussed how communities can grow and work together.
+    </p>
+
+    <ul class="links">
+      <li>
+        <a href="https://www.meetup.com/vlctechhub/events/317495224">
+          <span class="label">Event</span>
+          <span class="title">Meetup page</span>
+          <span class="desc">The event announcement on Meetup.</span>
+        </a>
+      </li>
+      <li>
+        <a href="slides/">
+          <span class="label">Slides</span>
+          <span class="title">Opening slides</span>
+          <span class="desc">How the open space worked: principles, marketplace and timetable.</span>
+        </a>
+      </li>
+      <li>
+        <a href="summary/">
+          <span class="label">Summary</span>
+          <span class="title">What we talked about</span>
+          <span class="desc">The topics and ideas from all 10 sessions, with photos of the board.</span>
+        </a>
+      </li>
+    </ul>
+
+    <h2>Main themes</h2>
+    <ul class="themes">
+      <li><strong>Shared, open infrastructure:</strong> an event aggregator no single organization owns, a venue directory and an open website.</li>
+      <li><strong>Coordination between communities:</strong> fewer clashing dates, shared venues, joint events and interdisciplinary projects.</li>
+      <li><strong>Lowering the barrier for newcomers:</strong> mentors for first talks, hiring-focused events, hackathons and fuck-up nights.</li>
+      <li><strong>Communities of builders:</strong> gathering people who build things, whatever their tech stack.</li>
+      <li><strong>Institutions and sponsors:</strong> reaching universities through recent alumni, and a sponsorship program with clear agreements.</li>
+      <li><strong>AI for communities:</strong> one agent per community, connected through MCP.</li>
+    </ul>
+    <section class="thanks">
+      <h2>Thanks</h2>
+      <p>Thank you to everyone who made this open space possible: the people who proposed topics, ran sessions, took notes and shared their ideas, and everyone who gave up a Saturday morning to help Valencia's tech communities grow together.</p>
+      <p>Many thanks to <a href="https://www.flywire.com">Flywire</a> for hosting the event in their offices.</p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    Organised by <a href="https://vlctechhub.org">VLCTechHub</a>.
+    Source on <a href="https://github.com/llyorshch/vlctechfest-OST-4-communities">GitHub</a>.
+  </footer>
+  <script src="lang.js"></script>
+</body>
+</html>

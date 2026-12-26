@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Summary · Open Space for Valencian tech communities · VLCTechHub</title>
+  <meta name="description" content="What Valencia's tech communities discussed at the VLCTechHub Open Space on 12 December 2026.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="alternate" hreflang="es" href="../es/summary/">
+  <link rel="alternate" hreflang="ca-ES-valencia" href="../va/summary/">
+  <script>
+    (function () {
+      // Show the browser's language, unless the visitor picked one; English is the fallback.
+      var lang = null;
+      try { lang = localStorage.getItem('lang'); } catch (e) {}
+      if (!lang) {
+        var langs = navigator.languages || [navigator.language || 'en'];
+        for (var i = 0; i < langs.length && !lang; i++) {
+          var l = String(langs[i]).toLowerCase();
+          if (l.indexOf('es') === 0) lang = 'es';
+          else if (l.indexOf('ca') === 0 || l.indexOf('va') === 0) lang = 'va';
+          else if (l.indexOf('en') === 0) lang = 'en';
+        }
+      }
+      if (lang === 'es' || lang === 'va') location.replace('../' + lang + '/summary/' + location.hash);
+    })();
+  </script>
+</head>
+<body>
+  <header class="slim">
+    <div class="wrap">
+      <nav class="lang" aria-label="Language">
+        <a href="./" data-lang="en" hreflang="en" lang="en" aria-current="true">English</a>
+        <a href="../es/summary/" data-lang="es" hreflang="es" lang="es">Español</a>
+        <a href="../va/summary/" data-lang="va" hreflang="ca-ES-valencia" lang="ca-ES-valencia">Valencià</a>
+      </nav>
+      <a href="../" class="back">← Open Space for Valencian tech communities</a>
+      <h1>Event summary</h1>
+      <p class="when">Saturday 12 December 2026 · Flywire offices, Valencia</p>
+    </div>
+  </header>
+
+  <main class="wrap article">
+    <aside class="contribute">
+      <strong>Missing something, or remember it differently?</strong>
+      This summary is open to everyone who took part.
+      <a href="#contribute">Suggest a change with a pull request</a>.
+    </aside>
+
+    <p>
+      The <a href="https://www.meetup.com/vlctechhub/events/317495224">VLCTechHub open space</a> on 12 December 2026 brought Valencia's tech communities together to discuss how they can grow and work together.
+      Attendees proposed the topics on sticky notes, and the topics were grouped into 10 sessions across five spaces, at 11:45 and 12:35.
+    </p>
+    <p>
+      This summary draws on photos of the session board, group notes from Fran Trapero (Python VLC) and Anaïs Martin, and the organizers' recollections.
+    </p>
+
+    <figure>
+      <a href="img/full-panel.jpg"><img src="img/full-panel.jpg" alt="The session board: five spaces and the topics proposed for the 11:45 and 12:35 slots" width="1800" height="1013"></a>
+      <figcaption>The session board: five spaces and the topics proposed for the 11:45 and 12:35 slots.</figcaption>
+    </figure>
+
+    <nav class="toc" aria-label="Contents">
+      <ul>
+        <li><a href="#themes">Main themes</a></li>
+        <li><a href="#space-1">Space 1: working together across communities</a></li>
+        <li><a href="#space-2">Space 2: first-time speakers, juniors and new attendees</a></li>
+        <li><a href="#space-3">Space 3: venues and institutions</a></li>
+        <li><a href="#space-4">Space 4: AI, sponsors and companies</a></li>
+        <li><a href="#space-5">Space 5: Barraca, a community of builders</a></li>
+        <li><a href="#proposals">Proposals to follow up</a></li>
+        <li><a href="#contribute">Contribute to this summary</a></li>
+      </ul>
+    </nav>
+
+    <section id="themes">
+      <h2>Main themes</h2>
+      <p>The sessions kept coming back to one idea: communities grow faster when they share infrastructure, open doors to newcomers and bring together people who build things.</p>
+      <ul>
+        <li><strong>Shared, open infrastructure:</strong> an event aggregator that no single organization owns, a shared calendar, a venue directory and an open website, built at a hackathon.</li>
+        <li><strong>Coordination between communities:</strong> fewer clashing dates, shared venues, joint events and interdisciplinary projects.</li>
+        <li><strong>Lowering the barrier for newcomers:</strong> mentors for first talks, hiring-focused events, hackathons and fuck-up nights.</li>
+        <li><strong>Communities of builders:</strong> Barraca's focus on people building things, whatever their tech stack, as a model to learn from.</li>
+        <li><strong>Institutions and sponsors:</strong> reaching universities through recent alumni, and a sponsorship program with clear agreements.</li>
+        <li><strong>AI for communities:</strong> one agent per community, connected through MCP.</li>
+        <li><strong>Communication:</strong> marketing needs work, and the channels are open questions (Slack only? the Fediverse?).</li>
+      </ul>
+    </section>
+
+    <section id="space-1">
+      <h2>Space 1: working together across communities</h2>
+      <p>Valencia needs an open event aggregator that no single organization owns, so communities stop clashing and can collaborate more easily.</p>
+      <p class="topics"><strong>Topics proposed:</strong> joint events between communities, an event aggregator, avoiding clashing schedules, collaboration within Valencia and with outside groups, Slack only?, the Fediverse, what communities expect from VLCTechHub, bringing VLCTechHub to more groups, community software projects that help Valencians.</p>
+      <ul>
+        <li><strong>An event aggregator:</strong> one place listing all events would reduce schedule clashes and help communities work together. Many meetups currently fall on the last Thursday of the month.</li>
+        <li><strong>Sustainable and open:</strong> the aggregator must not depend on one organization, VLCTechHub included. Different organizations should be able to share and add information in an open way.</li>
+        <li><strong>Possible tools:</strong> bring back the calendar on the VLCTechHub website using <a href="https://gancio.org/">Gancio</a>, an open-source shared events calendar. A public, open website makes it easier to find people to maintain it, and a hackathon could build the tools. Other options are <a href="https://openmeet.net/">OpenMeet</a> and <a href="https://atmo.rsvp/">atmo.rsvp</a>.</li>
+        <li><strong>More than communities:</strong> VLCTechHub could also bring together projects, especially interdisciplinary ones.</li>
+      </ul>
+      <figure class="portrait">
+        <a href="img/space-1.jpg"><img src="img/space-1.jpg" alt="Space 1 sticky notes" width="1013" height="1800" loading="lazy"></a>
+        <figcaption>Space 1 sticky notes.</figcaption>
+      </figure>
+    </section>
+
+    <section id="space-2">
+      <h2>Space 2: first-time speakers, juniors and new attendees</h2>
+      <p>Newcomers avoid speaking because the risk feels bigger than the reward, so communities should add benefits that tip the balance.</p>
+      <p class="topics"><strong>Topics proposed:</strong> junior speakers and mentoring for speakers, attracting young people, juniors, attracting attendees, reaching new people, helping juniors into the job market.</p>
+      <ul>
+        <li><strong>Why first-time speakers are hard to find:</strong> people early in their careers fear today's exposure. The benefit seems small next to the risk of a bad talk that is recorded and online forever.</li>
+        <li><strong>The exposure can't change, but the benefits can grow:</strong>
+          <ul>
+            <li>Events where companies say up front that they are hiring, aimed at students in their last year of vocational training (FP) or university.</li>
+            <li>A group of mentors who help people prepare their first talk.</li>
+            <li>Hackathons for people who prefer not to speak, so their code speaks for them.</li>
+            <li>Fuck-up nights, where senior professionals talk about times things went badly wrong. They put everyone on a more equal footing and show newcomers they are not that far from a seasoned professional.</li>
+          </ul>
+        </li>
+        <li><strong>Vocational students as contributors:</strong> FP students could help attract people and do some of the community work, but they need mentoring.</li>
+      </ul>
+      <figure class="portrait">
+        <a href="img/space-2.jpg"><img src="img/space-2.jpg" alt="Space 2 sticky notes" width="1013" height="1800" loading="lazy"></a>
+        <figcaption>Space 2 sticky notes.</figcaption>
+      </figure>
+    </section>
+
+    <section id="space-3">
+      <h2>Space 3: venues and institutions</h2>
+      <p>Communities can solve venues by sharing them, and the way into universities is through recent alumni.</p>
+
+      <h3>Venues and the size of VLCTechFest (11:45)</h3>
+      <p class="topics"><strong>Topics proposed:</strong> finding venues for events, venues, what size VLCTechFest should be (XS to XXL).</p>
+      <ul>
+        <li><strong>Share venues between communities,</strong> for example Las Naves. The GNU/Linux community already does this.</li>
+        <li><strong>A venue directory:</strong> VLCTechHub should keep a list of venues again.</li>
+        <li><strong>Communication and marketing</strong> could be much better.</li>
+        <li><strong>Open question:</strong> what size should VLCTechFest be?</li>
+      </ul>
+
+      <h3>Public institutions and universities (12:35)</h3>
+      <p class="topics"><strong>Topics proposed:</strong> getting local government involved, getting UPV and UV (Valencia's two main universities) involved, reaching out to universities.</p>
+      <ul>
+        <li><strong>The hard part is reaching the right people:</strong> people who want to help and can make decisions.</li>
+        <li><strong>Recent alumni are the best way in.</strong> Not people who graduated 30 years ago, but recent graduates who are still in touch with their teachers. Through them, communities can reach the people who make decisions at the universities.</li>
+      </ul>
+    </section>
+
+    <section id="space-4">
+      <h2>Space 4: AI, sponsors and companies</h2>
+      <p>Each community could run its own AI agent, and VLCTechHub could run a sponsorship program with clear agreements between companies and communities.</p>
+
+      <h3>AI and agents for communities (11:45)</h3>
+      <p class="topics"><strong>Topics proposed:</strong> how has AI changed your daily work?, agents for communities.</p>
+      <ul>
+        <li><strong>Global agents have limits:</strong> privacy is one, compared with local needs such as software development for communities and local services for universities.</li>
+        <li><strong>Approach:</strong> start from a global LLM (such as Claude) to build the base modules, then develop and adapt them locally for each community.</li>
+        <li><strong>Goal:</strong> each community has its own agent. The agents connect through MCP (a standard way to connect AI agents to tools and data), so people can ask one place and get information from every community.</li>
+      </ul>
+      <figure class="portrait">
+        <a href="img/space-4.jpg"><img src="img/space-4.jpg" alt="Space 4 sticky notes" width="1013" height="1800" loading="lazy"></a>
+        <figcaption>Space 4 sticky notes.</figcaption>
+      </figure>
+
+      <h3>Sponsorship and companies (12:35)</h3>
+      <p class="topics"><strong>Topics proposed:</strong> private company sponsors, sponsors, can communities and companies have a healthy relationship?</p>
+      <ul>
+        <li><strong>The hard part is matching expectations:</strong> companies need to understand what communities can realistically offer through their events and activities.</li>
+        <li><strong>A VLCTechHub sponsorship program</strong> could link companies with communities and projects.</li>
+        <li><strong>A clear "contract":</strong> each sponsorship rests on a clear agreement, so both sides know what they give and what they get.</li>
+      </ul>
+    </section>
+
+    <section id="space-5">
+      <h2>Space 5: Barraca, a community of builders</h2>
+      <p><a href="https://barraca.house/en/manifesto">Barraca Founders House</a> shows that gathering people who build things, whatever their background, grows a community fast.</p>
+      <ul>
+        <li><strong>Fast growth:</strong> Barraca is a new Valencia community that quickly brought together a strong group of talented, young people.</li>
+        <li><strong>Builders first:</strong> it gathers people who are actually building interesting things, whatever their tech stack. It is not organized as a "birds of a feather" group of people with similar backgrounds or interests. It's heterogeneous by design.</li>
+        <li><strong>Lesson for VLCTechHub:</strong> Barraca's success shows where things are heading. VLCTechHub can use it to adjust how it helps communities grow, which is its main goal.</li>
+      </ul>
+    </section>
+
+    <section id="proposals">
+      <h2>Proposals to follow up</h2>
+      <p>No owners or dates were set at the event. These proposals came up across the sessions:</p>
+      <ul>
+        <li>An open, shared event calendar that several organizations maintain.</li>
+        <li>A venue directory and shared venues between communities.</li>
+        <li>A hackathon to build the community tools.</li>
+        <li>A group of mentors for first-time speakers, plus hiring-focused events and fuck-up nights.</li>
+        <li>Outreach to universities through recent alumni.</li>
+        <li>A VLCTechHub sponsorship program with clear agreements.</li>
+        <li>A pilot of community agents connected through MCP.</li>
+        <li>Open questions: the size of VLCTechFest, and whether to be on channels beyond Slack, such as the Fediverse.</li>
+      </ul>
+      <p>Thanks to everyone who proposed topics and ran sessions, and to Fran Trapero and Anaïs Martin for sharing their group notes.</p>
+    </section>
+
+    <section id="contribute" class="contribute-box">
+      <h2>Contribute to this summary</h2>
+      <p>Did you take notes in a session, or is something missing or wrong? Anyone can propose a change with a pull request on GitHub:</p>
+      <ol>
+        <li><a href="https://github.com/llyorshch/vlctechfest-OST-4-communities/edit/main/site/summary/index.html">Edit this page on GitHub</a>. GitHub makes a copy (fork) of the repository for you if you need one.</li>
+        <li>Add or fix the text in the section for your space. The Spanish and Valencian versions are in <code>site/es/summary/</code> and <code>site/va/summary/</code>; update them too if you can, or ask in the pull request for help translating. Photos of your notes go in <code>site/summary/img/</code>.</li>
+        <li>Choose <strong>Propose changes</strong>, then <strong>Create pull request</strong>, and say briefly what you changed.</li>
+      </ol>
+      <p>Organizers review pull requests, and the site updates when one is merged. You can also <a href="https://github.com/llyorshch/vlctechfest-OST-4-communities/issues/new">open an issue</a> if you'd rather describe the change than make it.</p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    Last updated 26 December 2026.
+    Organised by <a href="https://vlctechhub.org">VLCTechHub</a>.
+    Source on <a href="https://github.com/llyorshch/vlctechfest-OST-4-communities">GitHub</a>.
+  </footer>
+  <script src="../lang.js"></script>
+</body>
+</html>
